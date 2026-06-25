@@ -21,4 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/sharmilidas/Codewithsharmili/tree/master/0191-number-of-1-bits) |
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0283-move-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
