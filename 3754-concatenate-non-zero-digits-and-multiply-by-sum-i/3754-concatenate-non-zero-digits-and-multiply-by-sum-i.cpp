@@ -18,7 +18,7 @@ public:
             x=x*10+rev%10;
             rev/=10;
         }
-        long long ans=(long long)x*sum;
+        long long ans=1LL*x*sum;
         return ans;
     }
 };
