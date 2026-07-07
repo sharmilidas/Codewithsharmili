@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sharmilidas/Codewithsharmili/tree/master/0014-longest-common-prefix) |
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/sharmilidas/Codewithsharmili/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sharmilidas/Codewithsharmili/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -79,4 +80,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sharmilidas/Codewithsharmili/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sharmilidas/Codewithsharmili/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
