@@ -1,8 +1,8 @@
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        typedef pair <int,int>  p;
-        unordered_map <int ,int> mp;
+        typedef pair<int,int> p;
+        unordered_map <int,int> mp;
         for(int num:nums){
             mp[num]++;
         }
