@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/sharmilidas/Codewithsharmili/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sharmilidas/Codewithsharmili/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0134-gas-station](https://github.com/sharmilidas/Codewithsharmili/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/sharmilidas/Codewithsharmili/tree/master/0198-house-robber) |
@@ -146,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/sharmilidas/Codewithsharmili/tree/master/2523-closest-prime-numbers-in-range) |
+## Greedy
+|  |
+| ------- |
+| [0134-gas-station](https://github.com/sharmilidas/Codewithsharmili/tree/master/0134-gas-station) |
 <!---LeetCode Topics End-->
