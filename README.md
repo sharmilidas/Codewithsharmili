@@ -159,10 +159,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
+| [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
+| [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
