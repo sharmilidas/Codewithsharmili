@@ -4,7 +4,7 @@ public:
         int n=s.size();
         vector <bool> taken(26,false);
         vector <int> lastindex(26);
-        string result;
+        string result="";
         for(int i=0;i<n;i++){
             char ch=s[i];
             lastindex[ch-'a']=i;
