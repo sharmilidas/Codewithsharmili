@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sharmilidas/Codewithsharmili/tree/master/0014-longest-common-prefix) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sharmilidas/Codewithsharmili/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Trie
 |  |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sharmilidas/Codewithsharmili/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
