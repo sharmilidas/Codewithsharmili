@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
+| [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sharmilidas/Codewithsharmili/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2965-find-missing-and-repeated-values](https://github.com/sharmilidas/Codewithsharmili/tree/master/2965-find-missing-and-repeated-values) |
@@ -159,12 +160,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
+| [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
+| [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Design
