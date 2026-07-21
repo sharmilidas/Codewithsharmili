@@ -1,30 +1,23 @@
 class Solution {
 public:
     int maxActiveSectionsAfterTrade(string s) {
-        int ones = 0;
-        for (char c : s)
-            if (c == '1') ones++;
-
-        string t = "1" + s + "1";
-
-        vector<pair<char, int>> runs;
-
-        for (char c : t) {
-            if (runs.empty() || runs.back().first != c)
-                runs.push_back({c, 1});
-            else
-                runs.back().second++;
-        }
-
-        int bestGain = 0;
-
-        for (int i = 1; i + 1 < runs.size(); i++) {
-            if (runs[i].first == '1') {
-                bestGain = max(bestGain,
-                               runs[i - 1].second + runs[i + 1].second);
+        int n=s.size();
+        int activecount= count(s.begin(),s.end(),'1');
+        vector <int> inactiveblock;
+        int i=0;
+        while(i<n){
+            if(s[i]=='0'){
+                int start=i;
+                while(i<n && s[i]=='0') i++;
+                inactiveblock.push_back(i-start);
+            }else{
+                i++;
             }
         }
-
-        return ones + bestGain;
+        int maxpairsum=0;
+        for(int i=1;i<inactiveblock.size();i++){
+            maxpairsum=max(maxpairsum,inactiveblock[i]+inactiveblock[i-1]);
+        }
+        return maxpairsum+activecount;
     }
 };
