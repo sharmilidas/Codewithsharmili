@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/sharmilidas/Codewithsharmili/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 | [2523-closest-prime-numbers-in-range](https://github.com/sharmilidas/Codewithsharmili/tree/master/2523-closest-prime-numbers-in-range) |
 | [2965-find-missing-and-repeated-values](https://github.com/sharmilidas/Codewithsharmili/tree/master/2965-find-missing-and-repeated-values) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/sharmilidas/Codewithsharmili/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/sharmilidas/Codewithsharmili/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0476-number-complement](https://github.com/sharmilidas/Codewithsharmili/tree/master/0476-number-complement) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Recursion
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
@@ -127,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/sharmilidas/Codewithsharmili/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
@@ -234,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharmilidas/Codewithsharmili/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
 | ------- |
