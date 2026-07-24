@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/sharmilidas/Codewithsharmili/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/sharmilidas/Codewithsharmili/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/sharmilidas/Codewithsharmili/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/sharmilidas/Codewithsharmili/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
