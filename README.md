@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/sharmilidas/Codewithsharmili/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sharmilidas/Codewithsharmili/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 | [2523-closest-prime-numbers-in-range](https://github.com/sharmilidas/Codewithsharmili/tree/master/2523-closest-prime-numbers-in-range) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/sharmilidas/Codewithsharmili/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/sharmilidas/Codewithsharmili/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sharmilidas/Codewithsharmili/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
