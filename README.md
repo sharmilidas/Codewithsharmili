@@ -253,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/sharmilidas/Codewithsharmili/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
