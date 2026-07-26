@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/sharmilidas/Codewithsharmili/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
+| [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
 ## Array
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/sharmilidas/Codewithsharmili/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
+| [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
 | [0946-validate-stack-sequences](https://github.com/sharmilidas/Codewithsharmili/tree/master/0946-validate-stack-sequences) |
 | [1260-shift-2d-grid](https://github.com/sharmilidas/Codewithsharmili/tree/master/1260-shift-2d-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
+| [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
 ## Combinatorics
 |  |
 | ------- |
@@ -287,4 +290,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/sharmilidas/Codewithsharmili/tree/master/0724-find-pivot-index) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
