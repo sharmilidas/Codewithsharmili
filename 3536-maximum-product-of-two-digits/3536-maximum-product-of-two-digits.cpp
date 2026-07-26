@@ -2,21 +2,21 @@ class Solution {
 public:
     int maxProduct(int n) {
         int copy=n;
-        
-        vector <int> digits;
+        int maxd=INT_MIN;
+        int secmaxd=INT_MIN;
         while(copy>0){
             int digit=copy%10;
-            digits.push_back(digit);
-            copy=copy/10;
-
-        }
-        int maxprod=INT_MIN;
-        for(int i=0;i<digits.size();i++){
-            for(int j=i+1;j<digits.size();j++){
-                maxprod=max(digits[i]*digits[j],maxprod);
+            if(digit>=maxd){
+                secmaxd=maxd;
+                maxd=digit;
             }
-        }
-        return maxprod;
+            else if(digit<maxd && digit>secmaxd){
+                secmaxd=digit;
+            }
+            copy/=10;
+            
 
+        }
+        return maxd*secmaxd;
     }
 };
