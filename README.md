@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sharmilidas/Codewithsharmili/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/sharmilidas/Codewithsharmili/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharmilidas/Codewithsharmili/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0189-rotate-array) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sharmilidas/Codewithsharmili/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sharmilidas/Codewithsharmili/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
