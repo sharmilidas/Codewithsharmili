@@ -2,10 +2,15 @@ class Solution {
 public:
     int maxProduct(vector<int>& nums) {
         int n=nums.size();
-        sort(nums.begin(),nums.end());
-        int max1=nums[n-2];
-        int max2=nums[n-1];
-        int prod=(max1-1)*(max2-1);
-        return prod;
+        int max=0;
+        int secmax=0;
+        for(int num:nums){
+            if(num>=max){
+                secmax=max;
+                max=num;
+            }
+            else if(num< max && num>secmax) secmax=num;
+        }
+        return (max-1)*(secmax-1);
     }
 };
