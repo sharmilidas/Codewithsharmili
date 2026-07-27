@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
+| [0414-third-maximum-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sharmilidas/Codewithsharmili/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/sharmilidas/Codewithsharmili/tree/master/0724-find-pivot-index) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sharmilidas/Codewithsharmili/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
+| [0414-third-maximum-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sharmilidas/Codewithsharmili/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
