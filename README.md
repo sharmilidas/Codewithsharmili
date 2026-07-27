@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/sharmilidas/Codewithsharmili/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
+| [0875-koko-eating-bananas](https://github.com/sharmilidas/Codewithsharmili/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
 | [0946-validate-stack-sequences](https://github.com/sharmilidas/Codewithsharmili/tree/master/0946-validate-stack-sequences) |
 | [1260-shift-2d-grid](https://github.com/sharmilidas/Codewithsharmili/tree/master/1260-shift-2d-grid) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sharmilidas/Codewithsharmili/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/sharmilidas/Codewithsharmili/tree/master/0441-arranging-coins) |
+| [0875-koko-eating-bananas](https://github.com/sharmilidas/Codewithsharmili/tree/master/0875-koko-eating-bananas) |
 ## Sliding Window
 |  |
 | ------- |
