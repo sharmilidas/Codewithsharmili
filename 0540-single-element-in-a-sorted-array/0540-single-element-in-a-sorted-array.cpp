@@ -12,6 +12,6 @@ public:
             }
             else r=mid;
         }
-        return nums[r];
+        return nums[l];
     }
 };
