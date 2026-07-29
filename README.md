@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/sharmilidas/Codewithsharmili/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sharmilidas/Codewithsharmili/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/sharmilidas/Codewithsharmili/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/sharmilidas/Codewithsharmili/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sharmilidas/Codewithsharmili/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/sharmilidas/Codewithsharmili/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/sharmilidas/Codewithsharmili/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0852-peak-index-in-a-mountain-array) |
