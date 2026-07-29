@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sharmilidas/Codewithsharmili/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/sharmilidas/Codewithsharmili/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/sharmilidas/Codewithsharmili/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sharmilidas/Codewithsharmili/tree/master/0069-sqrtx) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sharmilidas/Codewithsharmili/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sharmilidas/Codewithsharmili/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sharmilidas/Codewithsharmili/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/sharmilidas/Codewithsharmili/tree/master/0014-longest-common-prefix) |
 | [0179-largest-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
