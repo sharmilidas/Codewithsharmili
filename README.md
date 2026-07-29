@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sharmilidas/Codewithsharmili/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/sharmilidas/Codewithsharmili/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/sharmilidas/Codewithsharmili/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/sharmilidas/Codewithsharmili/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sharmilidas/Codewithsharmili/tree/master/0069-sqrtx) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/sharmilidas/Codewithsharmili/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/sharmilidas/Codewithsharmili/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/sharmilidas/Codewithsharmili/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/sharmilidas/Codewithsharmili/tree/master/0066-plus-one) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sharmilidas/Codewithsharmili/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [1260-shift-2d-grid](https://github.com/sharmilidas/Codewithsharmili/tree/master/1260-shift-2d-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/sharmilidas/Codewithsharmili/tree/master/2965-find-missing-and-repeated-values) |
