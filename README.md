@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/sharmilidas/Codewithsharmili/tree/master/0946-validate-stack-sequences) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1260-shift-2d-grid](https://github.com/sharmilidas/Codewithsharmili/tree/master/1260-shift-2d-grid) |
+| [1329-sort-the-matrix-diagonally](https://github.com/sharmilidas/Codewithsharmili/tree/master/1329-sort-the-matrix-diagonally) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [0498-diagonal-traverse](https://github.com/sharmilidas/Codewithsharmili/tree/master/0498-diagonal-traverse) |
 | [1260-shift-2d-grid](https://github.com/sharmilidas/Codewithsharmili/tree/master/1260-shift-2d-grid) |
+| [1329-sort-the-matrix-diagonally](https://github.com/sharmilidas/Codewithsharmili/tree/master/1329-sort-the-matrix-diagonally) |
 | [2965-find-missing-and-repeated-values](https://github.com/sharmilidas/Codewithsharmili/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sharmilidas/Codewithsharmili/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
+| [1329-sort-the-matrix-diagonally](https://github.com/sharmilidas/Codewithsharmili/tree/master/1329-sort-the-matrix-diagonally) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sharmilidas/Codewithsharmili/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3517-smallest-palindromic-rearrangement-i) |
