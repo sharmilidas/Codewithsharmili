@@ -17,9 +17,9 @@ public:
             }
             s.push(nums2[i]);
         }
-        vector <int> ans(m);
+        vector <int> ans;
         for(int i=0;i<m;i++){
-            ans[i]=(mp[nums1[i]]);
+            ans.push_back(mp[nums1[i]]);
         }
         return ans;
     }
