@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3446-sort-matrix-by-diagonals](https://github.com/sharmilidas/Codewithsharmili/tree/master/3446-sort-matrix-by-diagonals) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3689-maximum-total-subarray-value-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3689-maximum-total-subarray-value-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/sharmilidas/Codewithsharmili/tree/master/0976-largest-perimeter-triangle) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1833-maximum-ice-cream-bars](https://github.com/sharmilidas/Codewithsharmili/tree/master/1833-maximum-ice-cream-bars) |
+| [3689-maximum-total-subarray-value-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3689-maximum-total-subarray-value-i) |
 ## Stack
 |  |
 | ------- |
