@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/sharmilidas/Codewithsharmili/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sharmilidas/Codewithsharmili/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0844-backspace-string-compare](https://github.com/sharmilidas/Codewithsharmili/tree/master/0844-backspace-string-compare) |
+| [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
 | [0917-reverse-only-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0917-reverse-only-letters) |
 | [0948-bag-of-tokens](https://github.com/sharmilidas/Codewithsharmili/tree/master/0948-bag-of-tokens) |
 ## Dynamic Programming
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sharmilidas/Codewithsharmili/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
+| [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/sharmilidas/Codewithsharmili/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/sharmilidas/Codewithsharmili/tree/master/0976-largest-perimeter-triangle) |
 | [1329-sort-the-matrix-diagonally](https://github.com/sharmilidas/Codewithsharmili/tree/master/1329-sort-the-matrix-diagonally) |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/sharmilidas/Codewithsharmili/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
+| [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sharmilidas/Codewithsharmili/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0948-bag-of-tokens](https://github.com/sharmilidas/Codewithsharmili/tree/master/0948-bag-of-tokens) |
 | [0976-largest-perimeter-triangle](https://github.com/sharmilidas/Codewithsharmili/tree/master/0976-largest-perimeter-triangle) |
