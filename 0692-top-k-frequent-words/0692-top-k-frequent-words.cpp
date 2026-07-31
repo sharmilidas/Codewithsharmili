@@ -3,8 +3,8 @@ public:
     struct cmp {
         bool operator()(pair<string,int>& a, pair<string,int>& b) {
             if (a.second == b.second)
-                return a.first > b.first;   // lexicographically smaller first
-            return a.second < b.second;     // higher frequency first
+                return a.first > b.first;   // lexicographically smaller comes first
+            return a.second < b.second;     // higher frequency comes first
         }
     };
 
@@ -19,12 +19,13 @@ public:
                        vector<pair<string,int>>,
                        cmp> pq;
 
-        for(auto it : freq)
+        for(auto it : freq){
             pq.push({it.first, it.second});
+        }
 
         vector<string> ans;
 
-        while(k--) {
+        while(k--){
             ans.push_back(pq.top().first);
             pq.pop();
         }
