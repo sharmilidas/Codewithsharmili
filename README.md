@@ -257,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/sharmilidas/Codewithsharmili/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/sharmilidas/Codewithsharmili/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/sharmilidas/Codewithsharmili/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/sharmilidas/Codewithsharmili/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sharmilidas/Codewithsharmili/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sharmilidas/Codewithsharmili/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0496-next-greater-element-i) |
