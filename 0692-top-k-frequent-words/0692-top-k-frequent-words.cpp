@@ -1,29 +1,34 @@
 class Solution {
 public:
+    struct cmp {
+        bool operator()(pair<string,int>& a, pair<string,int>& b) {
+            if (a.second == b.second)
+                return a.first > b.first;   // lexicographically smaller first
+            return a.second < b.second;     // higher frequency first
+        }
+    };
+
     vector<string> topKFrequent(vector<string>& words, int k) {
-        unordered_map <string,int> mp;
-        for(string s:words){
-            mp[s]++;
-        }
-        vector <pair<string,int>> v;
-        for(auto it:mp){
-            v.push_back({it.first,it.second});
-        }
-        auto lambda=[](pair <string,int> &p1,pair <string,int> &p2){
-            if(p1.second==p2.second) return p1.first<p2.first;
-            else return p1.second>p2.second;
-        };
 
+        unordered_map<string,int> freq;
 
+        for(string word : words)
+            freq[word]++;
 
-        sort(v.begin(),v.end(),lambda);
-        int i=0;
-        vector <string> result(k);
-        while(i<k){
-            result[i]=v[i].first;
-            i++;
+        priority_queue<pair<string,int>,
+                       vector<pair<string,int>>,
+                       cmp> pq;
+
+        for(auto it : freq)
+            pq.push({it.first, it.second});
+
+        vector<string> ans;
+
+        while(k--) {
+            ans.push_back(pq.top().first);
+            pq.pop();
         }
-        
-        return result;
+
+        return ans;
     }
 };
