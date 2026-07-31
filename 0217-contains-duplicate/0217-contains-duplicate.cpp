@@ -1,12 +1,10 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        unordered_set <int> st;
+        unordered_set <int> s;
         for(int num:nums){
-            if(st.find(num)!=st.end()) return true;
-            else{
-                st.insert(num);
-            }
+            if(s.find(num)!=s.end()) return true;
+            else s.insert(num);
         }
         return false;
     }
