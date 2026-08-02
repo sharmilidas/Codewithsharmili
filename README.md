@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sharmilidas/Codewithsharmili/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/sharmilidas/Codewithsharmili/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/sharmilidas/Codewithsharmili/tree/master/0976-largest-perimeter-triangle) |
 | [2523-closest-prime-numbers-in-range](https://github.com/sharmilidas/Codewithsharmili/tree/master/2523-closest-prime-numbers-in-range) |
 | [2965-find-missing-and-repeated-values](https://github.com/sharmilidas/Codewithsharmili/tree/master/2965-find-missing-and-repeated-values) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/sharmilidas/Codewithsharmili/tree/master/0875-koko-eating-bananas) |
+| [0877-stone-game](https://github.com/sharmilidas/Codewithsharmili/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
 | [0896-monotonic-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0904-fruit-into-baskets) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
+| [0877-stone-game](https://github.com/sharmilidas/Codewithsharmili/tree/master/0877-stone-game) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Combinatorics
@@ -472,4 +475,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/sharmilidas/Codewithsharmili/tree/master/0997-find-the-town-judge) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/sharmilidas/Codewithsharmili/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
