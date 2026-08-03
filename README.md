@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/sharmilidas/Codewithsharmili/tree/master/1833-maximum-ice-cream-bars) |
 | [2187-minimum-time-to-complete-trips](https://github.com/sharmilidas/Codewithsharmili/tree/master/2187-minimum-time-to-complete-trips) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sharmilidas/Codewithsharmili/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sharmilidas/Codewithsharmili/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/2799-count-complete-subarrays-in-an-array) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/sharmilidas/Codewithsharmili/tree/master/1833-maximum-ice-cream-bars) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sharmilidas/Codewithsharmili/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sharmilidas/Codewithsharmili/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [3446-sort-matrix-by-diagonals](https://github.com/sharmilidas/Codewithsharmili/tree/master/3446-sort-matrix-by-diagonals) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/sharmilidas/Codewithsharmili/tree/master/3536-maximum-product-of-two-digits) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/sharmilidas/Codewithsharmili/tree/master/0976-largest-perimeter-triangle) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1833-maximum-ice-cream-bars](https://github.com/sharmilidas/Codewithsharmili/tree/master/1833-maximum-ice-cream-bars) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/sharmilidas/Codewithsharmili/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [3689-maximum-total-subarray-value-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/3689-maximum-total-subarray-value-i) |
 ## Stack
 |  |
