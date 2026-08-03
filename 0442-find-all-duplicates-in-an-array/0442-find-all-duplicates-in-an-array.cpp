@@ -1,16 +1,18 @@
 class Solution {
 public:
     vector<int> findDuplicates(vector<int>& nums) {
-        unordered_set <int> s;
-        vector <int> ans;
-        for(int num:nums){
-            if(s.find(num)!=s.end()){
-                ans.push_back(num);
+        int n=nums.size();
+        vector <int> result;
+        for(int i=0;i<n;i++){
+            int num=abs(nums[i]);
+            int idx=num-1;
+            if(nums[idx]<0){
+                result.push_back(num);
             }
             else{
-                s.insert(num);
+                nums[idx]*=-1;
             }
         }
-        return ans;
+        return result;
     }
 };
