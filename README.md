@@ -500,4 +500,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0877-stone-game](https://github.com/sharmilidas/Codewithsharmili/tree/master/0877-stone-game) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/sharmilidas/Codewithsharmili/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/sharmilidas/Codewithsharmili/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
