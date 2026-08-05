@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/sharmilidas/Codewithsharmili/tree/master/0498-diagonal-traverse) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sharmilidas/Codewithsharmili/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0643-maximum-average-subarray-i) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/sharmilidas/Codewithsharmili/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sharmilidas/Codewithsharmili/tree/master/0724-find-pivot-index) |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0904-fruit-into-baskets) |
 | [2090-k-radius-subarray-averages](https://github.com/sharmilidas/Codewithsharmili/tree/master/2090-k-radius-subarray-averages) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2302-count-subarrays-with-score-less-than-k) |
