@@ -288,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sharmilidas/Codewithsharmili/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sharmilidas/Codewithsharmili/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sharmilidas/Codewithsharmili/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/sharmilidas/Codewithsharmili/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2315-count-asterisks](https://github.com/sharmilidas/Codewithsharmili/tree/master/2315-count-asterisks) |
 | [2390-removing-stars-from-a-string](https://github.com/sharmilidas/Codewithsharmili/tree/master/2390-removing-stars-from-a-string) |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0904-fruit-into-baskets) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sharmilidas/Codewithsharmili/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2090-k-radius-subarray-averages](https://github.com/sharmilidas/Codewithsharmili/tree/master/2090-k-radius-subarray-averages) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
