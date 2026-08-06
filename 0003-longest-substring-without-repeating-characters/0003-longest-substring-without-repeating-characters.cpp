@@ -1,0 +1,18 @@
+class Solution {
+public:
+    int lengthOfLongestSubstring(string s) {
+        int n=s.size();
+        int left=0;
+        int maxlen=0;
+        unordered_map <char,int> mp;
+        for(int right=0;right<n;right++){
+            mp[s[right]]++;
+            while(left<n && mp[s[right]]>1){
+                mp[s[left]]--;
+                left++;
+            }
+            maxlen=max(maxlen,right-left+1);
+        }
+        return maxlen;
+    }
+};
