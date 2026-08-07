@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/1480-running-sum-of-1d-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sharmilidas/Codewithsharmili/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1833-maximum-ice-cream-bars](https://github.com/sharmilidas/Codewithsharmili/tree/master/1833-maximum-ice-cream-bars) |
 | [2090-k-radius-subarray-averages](https://github.com/sharmilidas/Codewithsharmili/tree/master/2090-k-radius-subarray-averages) |
 | [2187-minimum-time-to-complete-trips](https://github.com/sharmilidas/Codewithsharmili/tree/master/2187-minimum-time-to-complete-trips) |
