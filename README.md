@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/sharmilidas/Codewithsharmili/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/sharmilidas/Codewithsharmili/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/sharmilidas/Codewithsharmili/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0496-next-greater-element-i) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/sharmilidas/Codewithsharmili/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
+| [0424-longest-repeating-character-replacement](https://github.com/sharmilidas/Codewithsharmili/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/sharmilidas/Codewithsharmili/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sharmilidas/Codewithsharmili/tree/master/0692-top-k-frequent-words) |
 | [0844-backspace-string-compare](https://github.com/sharmilidas/Codewithsharmili/tree/master/0844-backspace-string-compare) |
@@ -441,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/sharmilidas/Codewithsharmili/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0904-fruit-into-baskets) |
