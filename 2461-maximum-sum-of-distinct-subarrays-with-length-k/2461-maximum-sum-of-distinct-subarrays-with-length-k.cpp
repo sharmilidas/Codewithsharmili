@@ -2,10 +2,10 @@ class Solution {
 public:
     long long maximumSubarraySum(vector<int>& nums, int k) {
         int n=nums.size();
+        int left=0;
         long long sum=0;
         long long maxsum=0;
         unordered_map <int,int> mp;
-        int left=0,right=0;
         for(int right=0;right<n;right++){
             sum+=nums[right];
             mp[nums[right]]++;
