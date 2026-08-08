@@ -575,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0196-delete-duplicate-emails](https://github.com/sharmilidas/Codewithsharmili/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/sharmilidas/Codewithsharmili/tree/master/0197-rising-temperature) |
 | [0596-classes-with-at-least-5-students](https://github.com/sharmilidas/Codewithsharmili/tree/master/0596-classes-with-at-least-5-students) |
+| [1683-invalid-tweets](https://github.com/sharmilidas/Codewithsharmili/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sharmilidas/Codewithsharmili/tree/master/1757-recyclable-and-low-fat-products) |
 ## Pigeonhole Principle
 |  |
