@@ -1,5 +1,9 @@
-class Solution:
-    def maxProfit(self, prices: List[int]) -> int:
+class Solution(object):
+    def maxProfit(self, prices):
+        """
+        :type prices: List[int]
+        :rtype: int
+        """
         n=len(prices)
         bestbuy=prices[0]
         maxprofit=0
@@ -9,3 +13,4 @@ class Solution:
             profit=prices[i]-bestbuy
             maxprofit=max(profit,maxprofit)
         return maxprofit
+        
