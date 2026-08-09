@@ -7,7 +7,7 @@ class Solution:
             else:
                 if len(stack)==0:
                     return False
-                elif stack[-1]=='(' and ch==')' or stack[-1]=='{' and ch=='}' or stack[-1]=='[' and ch==']':
+                elif (stack[-1]=='(' and ch==')') or (stack[-1]=='{' and ch=='}') or (stack[-1]=='[' and ch==']'):
                     stack.pop()
                 else:
                     return False
