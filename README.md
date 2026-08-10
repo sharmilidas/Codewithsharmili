@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmilidas/Codewithsharmili/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/sharmilidas/Codewithsharmili/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/sharmilidas/Codewithsharmili/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/sharmilidas/Codewithsharmili/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
 | [0455-assign-cookies](https://github.com/sharmilidas/Codewithsharmili/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/sharmilidas/Codewithsharmili/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/sharmilidas/Codewithsharmili/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sharmilidas/Codewithsharmili/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0948-bag-of-tokens](https://github.com/sharmilidas/Codewithsharmili/tree/master/0948-bag-of-tokens) |
