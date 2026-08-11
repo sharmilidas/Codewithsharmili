@@ -592,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/sharmilidas/Codewithsharmili/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1075-project-employees-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/1148-article-views-i) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/sharmilidas/Codewithsharmili/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1484-group-sold-products-by-the-date](https://github.com/sharmilidas/Codewithsharmili/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/sharmilidas/Codewithsharmili/tree/master/1527-patients-with-a-condition) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/sharmilidas/Codewithsharmili/tree/master/1633-percentage-of-users-attended-a-contest) |
