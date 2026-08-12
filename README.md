@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1800-maximum-ascending-subarray-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1833-maximum-ice-cream-bars](https://github.com/sharmilidas/Codewithsharmili/tree/master/1833-maximum-ice-cream-bars) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/sharmilidas/Codewithsharmili/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2090-k-radius-subarray-averages](https://github.com/sharmilidas/Codewithsharmili/tree/master/2090-k-radius-subarray-averages) |
 | [2187-minimum-time-to-complete-trips](https://github.com/sharmilidas/Codewithsharmili/tree/master/2187-minimum-time-to-complete-trips) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/sharmilidas/Codewithsharmili/tree/master/2225-find-players-with-zero-or-one-losses) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sharmilidas/Codewithsharmili/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sharmilidas/Codewithsharmili/tree/master/1208-get-equal-substrings-within-budget) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sharmilidas/Codewithsharmili/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/sharmilidas/Codewithsharmili/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/sharmilidas/Codewithsharmili/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2187-minimum-time-to-complete-trips](https://github.com/sharmilidas/Codewithsharmili/tree/master/2187-minimum-time-to-complete-trips) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/2302-count-subarrays-with-score-less-than-k) |
