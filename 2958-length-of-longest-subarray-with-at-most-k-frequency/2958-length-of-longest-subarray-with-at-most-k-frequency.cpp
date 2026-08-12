@@ -2,18 +2,18 @@ class Solution {
 public:
     int maxSubarrayLength(vector<int>& nums, int k) {
         int n=nums.size();
-        int i=0,j=0;
-        int result=0;
+        int left=0;
+        int maxlen=0;
         unordered_map <int,int> mp;
-        while(j<n){
-            mp[nums[j]]++;
-            while(i<j && mp[nums[j]]>k){
-                mp[nums[i]]--;
-                i++;
+        for(int right=0;right<n;right++){
+            mp[nums[right]]++;
+            while(mp[nums[right]]>k){
+                mp[nums[left]]--;
+                
+                left++;
             }
-            result=max(result,j-i+1);
-            j++;
+            maxlen=max(maxlen,right-left+1);
         }
-        return result;
+        return maxlen;
     }
 };
