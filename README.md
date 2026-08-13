@@ -618,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/1174-immediate-food-delivery-ii) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/sharmilidas/Codewithsharmili/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1251-average-selling-price](https://github.com/sharmilidas/Codewithsharmili/tree/master/1251-average-selling-price) |
+| [1321-restaurant-growth](https://github.com/sharmilidas/Codewithsharmili/tree/master/1321-restaurant-growth) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/sharmilidas/Codewithsharmili/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/sharmilidas/Codewithsharmili/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sharmilidas/Codewithsharmili/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
