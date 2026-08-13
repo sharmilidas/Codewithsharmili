@@ -612,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/1148-article-views-i) |
 | [1174-immediate-food-delivery-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/1174-immediate-food-delivery-ii) |
+| [1251-average-selling-price](https://github.com/sharmilidas/Codewithsharmili/tree/master/1251-average-selling-price) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/sharmilidas/Codewithsharmili/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sharmilidas/Codewithsharmili/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1484-group-sold-products-by-the-date](https://github.com/sharmilidas/Codewithsharmili/tree/master/1484-group-sold-products-by-the-date) |
