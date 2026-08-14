@@ -2,13 +2,13 @@ class Solution {
 public:
     int maximumLengthSubstring(string s) {
         int n=s.size();
-        unordered_map <int,int> mp;
+        vector <int> freq(26,0);
         int left=0;
         int maxlen=0;
         for(int right=0;right<n;right++){
-            mp[s[right]]++;
-            while(mp[s[right]]>2){
-                mp[s[left]]--;
+            freq[s[right]-'a']++;
+            while(freq[s[right]-'a']>2){
+                freq[s[left]-'a']--;
                 left++;
             }
             maxlen=max(maxlen,right-left+1);
