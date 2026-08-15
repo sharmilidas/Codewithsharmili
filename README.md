@@ -664,4 +664,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sharmilidas/Codewithsharmili/tree/master/0075-sort-colors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sharmilidas/Codewithsharmili/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
