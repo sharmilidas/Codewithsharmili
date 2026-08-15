@@ -5,7 +5,7 @@ public:
         isprime[0]=false;
         isprime[1]=false;
         for(int i=2;i*i<=n;i++){
-            if(isprime[i]==true){
+            if(isprime[i]){
                 for(int j=2;i*j<=n;j++){
                     isprime[i*j]=false;
                 }
