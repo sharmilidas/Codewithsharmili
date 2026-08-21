@@ -1,24 +1,30 @@
 class Solution {
 public:
-    int start=0;
-    int maxlen=1;
-    void expand(string s,int left,int right){
-        while(left>=0 && right<s.size()&& s[left]==s[right]){
-            left--;
-            right++;
-        }
-        int len=right-left-1;
-        if(len>maxlen){
-            maxlen=len;
-            start=left+1;
-        }
-
-    }
     string longestPalindrome(string s) {
-        for(int i=0;i<s.size();i++){
-            expand(s,i,i);
-            expand(s,i,i+1);
-
+        int start=0;
+        int maxlen=1;
+        int n=s.size();
+        for(int i=0;i<n;i++){
+            int left=i;
+            int right=i;
+            while(left>=0 && right<n && s[left]==s[right]){
+                if(right-left+1>maxlen){
+                    start=left;
+                    maxlen=right-left+1;
+                }
+                left--;
+                right++;
+            }
+            left=i;
+            right=i+1;
+            while(left>=0 && right<n && s[left]==s[right]){
+                if(right-left+1>maxlen){
+                    start=left;
+                    maxlen=right-left+1;
+                }
+                left--;
+                right++;
+            }
         }
         return s.substr(start,maxlen);
     }
