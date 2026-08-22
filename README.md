@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/sharmilidas/Codewithsharmili/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/sharmilidas/Codewithsharmili/tree/master/0231-power-of-two) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/sharmilidas/Codewithsharmili/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sharmilidas/Codewithsharmili/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sharmilidas/Codewithsharmili/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sharmilidas/Codewithsharmili/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -725,4 +727,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sharmilidas/Codewithsharmili/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
