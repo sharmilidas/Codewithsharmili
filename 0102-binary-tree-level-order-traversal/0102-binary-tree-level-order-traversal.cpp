@@ -12,8 +12,8 @@
 class Solution {
 public:
     vector<vector<int>> levelOrder(TreeNode* root) {
-        queue <TreeNode*> q;
         vector <vector<int>> ans;
+        queue <TreeNode*> q;
         if(!root) return ans;
         q.push(root);
         while(!q.empty()){
@@ -28,6 +28,7 @@ public:
             }
             ans.push_back(levels);
         }
+
         return ans;
     }
 };
