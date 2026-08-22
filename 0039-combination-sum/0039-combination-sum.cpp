@@ -13,7 +13,7 @@ public:
         }
 
         current.push_back(nums[i]);
-        helper(nums,current,target-nums[i],i+1);
+        
         helper(nums,current,target-nums[i],i);
 
         current.pop_back();
