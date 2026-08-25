@@ -7,6 +7,7 @@ public:
         for(int i=0;i<n;i++){
             if(prices[i]<bestbuy){
                 bestbuy=prices[i];
+                
             }
             int profit=prices[i]-bestbuy;
             maxprofit=max(profit,maxprofit);
