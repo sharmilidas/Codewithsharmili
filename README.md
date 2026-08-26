@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/sharmilidas/Codewithsharmili/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/sharmilidas/Codewithsharmili/tree/master/0498-diagonal-traverse) |
+| [0503-next-greater-element-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sharmilidas/Codewithsharmili/tree/master/0560-subarray-sum-equals-k) |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/sharmilidas/Codewithsharmili/tree/master/0145-binary-tree-postorder-traversal) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/sharmilidas/Codewithsharmili/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sharmilidas/Codewithsharmili/tree/master/0844-backspace-string-compare) |
@@ -462,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/sharmilidas/Codewithsharmili/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/sharmilidas/Codewithsharmili/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/sharmilidas/Codewithsharmili/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/sharmilidas/Codewithsharmili/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sharmilidas/Codewithsharmili/tree/master/1081-smallest-subsequence-of-distinct-characters) |
