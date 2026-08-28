@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sharmilidas/Codewithsharmili/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/sharmilidas/Codewithsharmili/tree/master/0455-assign-cookies) |
+| [0494-target-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/sharmilidas/Codewithsharmili/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/sharmilidas/Codewithsharmili/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0503-next-greater-element-ii) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/sharmilidas/Codewithsharmili/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0264-ugly-number-ii) |
+| [0494-target-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/sharmilidas/Codewithsharmili/tree/master/0509-fibonacci-number) |
 | [0583-delete-operation-for-two-strings](https://github.com/sharmilidas/Codewithsharmili/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/sharmilidas/Codewithsharmili/tree/master/0647-palindromic-substrings) |
@@ -795,6 +797,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/sharmilidas/Codewithsharmili/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/sharmilidas/Codewithsharmili/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sharmilidas/Codewithsharmili/tree/master/0090-subsets-ii) |
+| [0494-target-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0494-target-sum) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -817,4 +820,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/sharmilidas/Codewithsharmili/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sharmilidas/Codewithsharmili/tree/master/0547-number-of-provinces) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sharmilidas/Codewithsharmili/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
