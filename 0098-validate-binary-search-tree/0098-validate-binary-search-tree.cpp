@@ -11,12 +11,13 @@
  */
 class Solution {
 public:
-    bool helper(TreeNode* root,long minVal,long maxVal){
+    bool helper(TreeNode* root,long minval,long maxval){
         if(!root) return true;
-        if(root->val <=minVal || root->val>=maxVal) return false;
-        return helper(root->left,minVal,root->val) && helper(root->right,root->val,maxVal);
+        if(root->val<=minval || root->val>=maxval) return false;
+        return helper(root->left,minval,root->val) && helper(root->right,root->val,maxval);
     }
     bool isValidBST(TreeNode* root) {
+        
         return helper(root,LLONG_MIN,LLONG_MAX);
     }
 };
