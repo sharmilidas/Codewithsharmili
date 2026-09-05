@@ -11,8 +11,6 @@ public:
         for(int i=0;i<n;i++){
             maxi=max(maxi,nums[i]);
             mini[i]=maxi-mini[i];
-        }
-        for(int i=0;i<n;i++){
             if(mini[i]<=k) return i;
         }
         return -1;
