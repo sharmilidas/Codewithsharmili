@@ -6,10 +6,10 @@ public:
         vector <int> ans;
         for(int i=0;i<n;i++){
             int first=nums[i];
-            int second=target-first;
-            if(mp.find(second)!=mp.end()){
-                ans.push_back(mp[second]);
+            int sec=target-first;
+            if(mp.find(sec)!=mp.end()){
                 ans.push_back(i);
+                ans.push_back(mp[sec]);
             }
             mp[first]=i;
         }
